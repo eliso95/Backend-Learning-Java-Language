@@ -1,0 +1,7 @@
+package com.example2;
+
+public enum Modelo {
+	
+	ALPINE, MEGANE, RAFALE, SCENIC, BMW, FERRARI, BUGATTI, LAMBORGHINI, MERCEDES, RANGE_ROVER
+
+}
